@@ -7,3 +7,4 @@ plots/*.png
 results/*.csv
 results/*.json
 !results/README.txt
+pat.txt
