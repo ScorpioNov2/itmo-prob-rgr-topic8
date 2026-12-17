@@ -22,7 +22,9 @@ from config import (
 )
 from generator import run_monte_carlo, run_scalar_demo
 from analyzer import analyze_simulation, get_theoretical_stats
-from visualizer import build_all_plots
+from optimizer import build_interpolated_params, find_optimal_scenario
+from visualizer import build_all_plots, build_optimization_plots
+
 
 ROOT = Path(__file__).resolve().parent
 RESULTS_DIR = ROOT / "results"
@@ -78,17 +80,25 @@ def run_project() -> None:
     base_data = run_monte_carlo(BASE_PARAMS, n_sim=N_SIM, seed=SEED)
     accel_data = run_monte_carlo(ACCEL_PARAMS, n_sim=N_SIM, seed=SEED)
 
+    # 2.5 Поиск оптимального сценария ускорения (alpha*)
+    opt_result = find_optimal_scenario()
+    best_alpha = float(opt_result["best"]["alpha"])
+    opt_params = build_interpolated_params(best_alpha)
+
     # 3. Теоретические характеристики.
     theory_base = get_theoretical_stats(BASE_PARAMS)
     theory_accel = get_theoretical_stats(ACCEL_PARAMS)
+    theory_opt = get_theoretical_stats(opt_params)
     _save_theory(RESULTS_DIR / "theory_BASE.csv", theory_base)
     _save_theory(RESULTS_DIR / "theory_ACCEL.csv", theory_accel)
+    _save_theory(RESULTS_DIR / "theory_OPTIMAL.csv", theory_opt)
 
     # 4. Характеристики результатов моделирования и риски.
     metrics_base = analyze_simulation(base_data, MAX_DAYS, MAX_BUDGET)
     metrics_accel = analyze_simulation(accel_data, MAX_DAYS, MAX_BUDGET)
     _save_json(RESULTS_DIR / "metrics_BASE.json", metrics_base)
     _save_json(RESULTS_DIR / "metrics_ACCEL.json", metrics_accel)
+    _save_json(RESULTS_DIR / "optimization.json", opt_result)
 
     comparison = _build_comparison(metrics_base, metrics_accel)
     comparison.to_csv(RESULTS_DIR / "comparison.csv", index=False, encoding="utf-8", float_format="%.10f")
@@ -109,13 +119,50 @@ def run_project() -> None:
             f"ожидалось {PLOT_FILENAMES}"
         )
 
+    # 5.5. Поиск оптимального сценария ускорения (alpha) и доп. графики
+    opt_result = find_optimal_scenario()
+    _save_json(RESULTS_DIR / "optimization.json", opt_result)
+
+    opt_data = run_monte_carlo(
+        build_interpolated_params(opt_result["best"]["alpha"]),
+        n_sim=N_SIM,
+        seed=SEED,
+    )
+
+    build_optimization_plots(
+        base_data,
+        opt_data,
+        accel_data,
+        opt_result,
+        MAX_DAYS,
+        MAX_BUDGET,
+        output_dir=str(PLOTS_DIR),
+    )
+
+    # Формируем расширенную таблицу сравнения (BASE, OPTIMAL, ACCEL) по столбцам
+    opt_stats = analyze_simulation(opt_data, max_days=MAX_DAYS, max_budget=MAX_BUDGET)
+    opt_col_name = f"OPTIMAL (α={best_alpha:.2f})"
+
+    comparison_3 = comparison.copy()
+    comparison_3.insert(
+        2,
+        opt_col_name,
+        comparison_3["metric"].map(opt_stats),
+    )
+    comparison_3["opt_vs_base_abs"] = comparison_3[opt_col_name] - comparison_3["BASE"]
+    comparison_3["opt_vs_base_pct"] = (
+        comparison_3["opt_vs_base_abs"] / comparison_3["BASE"] * 100.0
+    )
+
     # 6. Краткий итог в консоли.
     print("\n=== BASE: теоретические характеристики ===")
     print(theory_base.round(4).to_string())
     print("\n=== ACCEL: теоретические характеристики ===")
     print(theory_accel.round(4).to_string())
-    print("\n=== Сравнение результатов моделирования ===")
-    print(comparison.round(4).to_string(index=False))
+    print(f"\n=== OPTIMAL (α = {best_alpha:.2f}): теоретические характеристики ===")
+    print(theory_opt.round(4).to_string())
+    print("\n=== Сравнение результатов моделирования (3 сценария) ===")
+    print(comparison_3.round(4).to_string(index=False))
     print(f"\nРезультаты сохранены в: {RESULTS_DIR}")
     print(f"Графики сохранены в:   {PLOTS_DIR}")
 
