@@ -1,0 +1,616 @@
+{
+  "best": {
+    "alpha": 0.44,
+    "P_success": 0.6492,
+    "P_over_days": 0.1426,
+    "P_over_budget": 0.2479
+  },
+  "curve": [
+    {
+      "alpha": 0.0,
+      "P_success": 0.5548,
+      "P_over_days": 0.354,
+      "P_over_budget": 0.144
+    },
+    {
+      "alpha": 0.01,
+      "P_success": 0.5577,
+      "P_over_days": 0.348,
+      "P_over_budget": 0.1463
+    },
+    {
+      "alpha": 0.02,
+      "P_success": 0.5604,
+      "P_over_days": 0.3439,
+      "P_over_budget": 0.148
+    },
+    {
+      "alpha": 0.03,
+      "P_success": 0.5633,
+      "P_over_days": 0.3391,
+      "P_over_budget": 0.1497
+    },
+    {
+      "alpha": 0.04,
+      "P_success": 0.566,
+      "P_over_days": 0.3334,
+      "P_over_budget": 0.1522
+    },
+    {
+      "alpha": 0.05,
+      "P_success": 0.5683,
+      "P_over_days": 0.3284,
+      "P_over_budget": 0.1546
+    },
+    {
+      "alpha": 0.06,
+      "P_success": 0.5718,
+      "P_over_days": 0.3235,
+      "P_over_budget": 0.1557
+    },
+    {
+      "alpha": 0.07,
+      "P_success": 0.5761,
+      "P_over_days": 0.3178,
+      "P_over_budget": 0.1574
+    },
+    {
+      "alpha": 0.08,
+      "P_success": 0.5799,
+      "P_over_days": 0.3122,
+      "P_over_budget": 0.1592
+    },
+    {
+      "alpha": 0.09,
+      "P_success": 0.5827,
+      "P_over_days": 0.3072,
+      "P_over_budget": 0.1619
+    },
+    {
+      "alpha": 0.1,
+      "P_success": 0.5861,
+      "P_over_days": 0.3019,
+      "P_over_budget": 0.1636
+    },
+    {
+      "alpha": 0.11,
+      "P_success": 0.5902,
+      "P_over_days": 0.2957,
+      "P_over_budget": 0.1658
+    },
+    {
+      "alpha": 0.12,
+      "P_success": 0.5931,
+      "P_over_days": 0.2904,
+      "P_over_budget": 0.1679
+    },
+    {
+      "alpha": 0.13,
+      "P_success": 0.5956,
+      "P_over_days": 0.2861,
+      "P_over_budget": 0.1701
+    },
+    {
+      "alpha": 0.14,
+      "P_success": 0.5978,
+      "P_over_days": 0.2807,
+      "P_over_budget": 0.173
+    },
+    {
+      "alpha": 0.15,
+      "P_success": 0.6001,
+      "P_over_days": 0.2756,
+      "P_over_budget": 0.1757
+    },
+    {
+      "alpha": 0.16,
+      "P_success": 0.6024,
+      "P_over_days": 0.2715,
+      "P_over_budget": 0.1773
+    },
+    {
+      "alpha": 0.17,
+      "P_success": 0.6057,
+      "P_over_days": 0.2668,
+      "P_over_budget": 0.1785
+    },
+    {
+      "alpha": 0.18,
+      "P_success": 0.6078,
+      "P_over_days": 0.2618,
+      "P_over_budget": 0.1808
+    },
+    {
+      "alpha": 0.19,
+      "P_success": 0.6091,
+      "P_over_days": 0.2579,
+      "P_over_budget": 0.1834
+    },
+    {
+      "alpha": 0.2,
+      "P_success": 0.6099,
+      "P_over_days": 0.2539,
+      "P_over_budget": 0.1869
+    },
+    {
+      "alpha": 0.21,
+      "P_success": 0.6138,
+      "P_over_days": 0.2477,
+      "P_over_budget": 0.1885
+    },
+    {
+      "alpha": 0.22,
+      "P_success": 0.6174,
+      "P_over_days": 0.2412,
+      "P_over_budget": 0.1912
+    },
+    {
+      "alpha": 0.23,
+      "P_success": 0.6199,
+      "P_over_days": 0.236,
+      "P_over_budget": 0.1934
+    },
+    {
+      "alpha": 0.24,
+      "P_success": 0.6218,
+      "P_over_days": 0.231,
+      "P_over_budget": 0.1963
+    },
+    {
+      "alpha": 0.25,
+      "P_success": 0.6236,
+      "P_over_days": 0.2264,
+      "P_over_budget": 0.1986
+    },
+    {
+      "alpha": 0.26,
+      "P_success": 0.6266,
+      "P_over_days": 0.2208,
+      "P_over_budget": 0.2001
+    },
+    {
+      "alpha": 0.27,
+      "P_success": 0.6277,
+      "P_over_days": 0.2173,
+      "P_over_budget": 0.203
+    },
+    {
+      "alpha": 0.28,
+      "P_success": 0.6303,
+      "P_over_days": 0.2129,
+      "P_over_budget": 0.2048
+    },
+    {
+      "alpha": 0.29,
+      "P_success": 0.6318,
+      "P_over_days": 0.2087,
+      "P_over_budget": 0.2068
+    },
+    {
+      "alpha": 0.3,
+      "P_success": 0.633,
+      "P_over_days": 0.2038,
+      "P_over_budget": 0.2098
+    },
+    {
+      "alpha": 0.31,
+      "P_success": 0.6347,
+      "P_over_days": 0.1989,
+      "P_over_budget": 0.2124
+    },
+    {
+      "alpha": 0.32,
+      "P_success": 0.6371,
+      "P_over_days": 0.1942,
+      "P_over_budget": 0.2148
+    },
+    {
+      "alpha": 0.33,
+      "P_success": 0.6387,
+      "P_over_days": 0.1895,
+      "P_over_budget": 0.2172
+    },
+    {
+      "alpha": 0.34,
+      "P_success": 0.6413,
+      "P_over_days": 0.184,
+      "P_over_budget": 0.2195
+    },
+    {
+      "alpha": 0.35,
+      "P_success": 0.6425,
+      "P_over_days": 0.1798,
+      "P_over_budget": 0.2217
+    },
+    {
+      "alpha": 0.36,
+      "P_success": 0.6425,
+      "P_over_days": 0.1751,
+      "P_over_budget": 0.2256
+    },
+    {
+      "alpha": 0.37,
+      "P_success": 0.6447,
+      "P_over_days": 0.1701,
+      "P_over_budget": 0.2276
+    },
+    {
+      "alpha": 0.38,
+      "P_success": 0.6458,
+      "P_over_days": 0.166,
+      "P_over_budget": 0.2302
+    },
+    {
+      "alpha": 0.39,
+      "P_success": 0.6457,
+      "P_over_days": 0.1622,
+      "P_over_budget": 0.2333
+    },
+    {
+      "alpha": 0.4,
+      "P_success": 0.6463,
+      "P_over_days": 0.1581,
+      "P_over_budget": 0.2366
+    },
+    {
+      "alpha": 0.41,
+      "P_success": 0.6472,
+      "P_over_days": 0.1548,
+      "P_over_budget": 0.2394
+    },
+    {
+      "alpha": 0.42,
+      "P_success": 0.6469,
+      "P_over_days": 0.1513,
+      "P_over_budget": 0.2428
+    },
+    {
+      "alpha": 0.43,
+      "P_success": 0.6484,
+      "P_over_days": 0.147,
+      "P_over_budget": 0.245
+    },
+    {
+      "alpha": 0.44,
+      "P_success": 0.6492,
+      "P_over_days": 0.1426,
+      "P_over_budget": 0.2479
+    },
+    {
+      "alpha": 0.45,
+      "P_success": 0.6486,
+      "P_over_days": 0.1386,
+      "P_over_budget": 0.2516
+    },
+    {
+      "alpha": 0.46,
+      "P_success": 0.6485,
+      "P_over_days": 0.1353,
+      "P_over_budget": 0.2543
+    },
+    {
+      "alpha": 0.47,
+      "P_success": 0.6485,
+      "P_over_days": 0.1314,
+      "P_over_budget": 0.2575
+    },
+    {
+      "alpha": 0.48,
+      "P_success": 0.6489,
+      "P_over_days": 0.1278,
+      "P_over_budget": 0.2604
+    },
+    {
+      "alpha": 0.49,
+      "P_success": 0.6481,
+      "P_over_days": 0.1235,
+      "P_over_budget": 0.2647
+    },
+    {
+      "alpha": 0.5,
+      "P_success": 0.6477,
+      "P_over_days": 0.1199,
+      "P_over_budget": 0.268
+    },
+    {
+      "alpha": 0.51,
+      "P_success": 0.6464,
+      "P_over_days": 0.1163,
+      "P_over_budget": 0.272
+    },
+    {
+      "alpha": 0.52,
+      "P_success": 0.6455,
+      "P_over_days": 0.1138,
+      "P_over_budget": 0.2744
+    },
+    {
+      "alpha": 0.53,
+      "P_success": 0.645,
+      "P_over_days": 0.1102,
+      "P_over_budget": 0.2777
+    },
+    {
+      "alpha": 0.54,
+      "P_success": 0.6442,
+      "P_over_days": 0.1072,
+      "P_over_budget": 0.2803
+    },
+    {
+      "alpha": 0.55,
+      "P_success": 0.6445,
+      "P_over_days": 0.1033,
+      "P_over_budget": 0.2835
+    },
+    {
+      "alpha": 0.56,
+      "P_success": 0.6438,
+      "P_over_days": 0.0997,
+      "P_over_budget": 0.2868
+    },
+    {
+      "alpha": 0.57,
+      "P_success": 0.6431,
+      "P_over_days": 0.0969,
+      "P_over_budget": 0.2899
+    },
+    {
+      "alpha": 0.58,
+      "P_success": 0.6415,
+      "P_over_days": 0.0934,
+      "P_over_budget": 0.2944
+    },
+    {
+      "alpha": 0.59,
+      "P_success": 0.641,
+      "P_over_days": 0.0897,
+      "P_over_budget": 0.2978
+    },
+    {
+      "alpha": 0.6,
+      "P_success": 0.6388,
+      "P_over_days": 0.0873,
+      "P_over_budget": 0.3022
+    },
+    {
+      "alpha": 0.61,
+      "P_success": 0.6367,
+      "P_over_days": 0.084,
+      "P_over_budget": 0.307
+    },
+    {
+      "alpha": 0.62,
+      "P_success": 0.6357,
+      "P_over_days": 0.0807,
+      "P_over_budget": 0.3105
+    },
+    {
+      "alpha": 0.63,
+      "P_success": 0.6358,
+      "P_over_days": 0.0774,
+      "P_over_budget": 0.313
+    },
+    {
+      "alpha": 0.64,
+      "P_success": 0.6357,
+      "P_over_days": 0.0746,
+      "P_over_budget": 0.3156
+    },
+    {
+      "alpha": 0.65,
+      "P_success": 0.6335,
+      "P_over_days": 0.0719,
+      "P_over_budget": 0.32
+    },
+    {
+      "alpha": 0.66,
+      "P_success": 0.6311,
+      "P_over_days": 0.069,
+      "P_over_budget": 0.3248
+    },
+    {
+      "alpha": 0.67,
+      "P_success": 0.6294,
+      "P_over_days": 0.0671,
+      "P_over_budget": 0.3282
+    },
+    {
+      "alpha": 0.68,
+      "P_success": 0.6255,
+      "P_over_days": 0.0653,
+      "P_over_budget": 0.3338
+    },
+    {
+      "alpha": 0.69,
+      "P_success": 0.6248,
+      "P_over_days": 0.0622,
+      "P_over_budget": 0.3366
+    },
+    {
+      "alpha": 0.7,
+      "P_success": 0.6231,
+      "P_over_days": 0.0596,
+      "P_over_budget": 0.3399
+    },
+    {
+      "alpha": 0.71,
+      "P_success": 0.6213,
+      "P_over_days": 0.0569,
+      "P_over_budget": 0.3434
+    },
+    {
+      "alpha": 0.72,
+      "P_success": 0.6201,
+      "P_over_days": 0.0541,
+      "P_over_budget": 0.3468
+    },
+    {
+      "alpha": 0.73,
+      "P_success": 0.6192,
+      "P_over_days": 0.0507,
+      "P_over_budget": 0.35
+    },
+    {
+      "alpha": 0.74,
+      "P_success": 0.6173,
+      "P_over_days": 0.0488,
+      "P_over_budget": 0.3533
+    },
+    {
+      "alpha": 0.75,
+      "P_success": 0.6156,
+      "P_over_days": 0.047,
+      "P_over_budget": 0.3559
+    },
+    {
+      "alpha": 0.76,
+      "P_success": 0.6136,
+      "P_over_days": 0.0444,
+      "P_over_budget": 0.3596
+    },
+    {
+      "alpha": 0.77,
+      "P_success": 0.6114,
+      "P_over_days": 0.0421,
+      "P_over_budget": 0.363
+    },
+    {
+      "alpha": 0.78,
+      "P_success": 0.6095,
+      "P_over_days": 0.0404,
+      "P_over_budget": 0.3661
+    },
+    {
+      "alpha": 0.79,
+      "P_success": 0.6073,
+      "P_over_days": 0.039,
+      "P_over_budget": 0.3691
+    },
+    {
+      "alpha": 0.8,
+      "P_success": 0.606,
+      "P_over_days": 0.0363,
+      "P_over_budget": 0.3724
+    },
+    {
+      "alpha": 0.81,
+      "P_success": 0.6041,
+      "P_over_days": 0.0345,
+      "P_over_budget": 0.3752
+    },
+    {
+      "alpha": 0.82,
+      "P_success": 0.6015,
+      "P_over_days": 0.033,
+      "P_over_budget": 0.3788
+    },
+    {
+      "alpha": 0.83,
+      "P_success": 0.5986,
+      "P_over_days": 0.0307,
+      "P_over_budget": 0.3835
+    },
+    {
+      "alpha": 0.84,
+      "P_success": 0.5946,
+      "P_over_days": 0.03,
+      "P_over_budget": 0.3881
+    },
+    {
+      "alpha": 0.85,
+      "P_success": 0.5915,
+      "P_over_days": 0.0284,
+      "P_over_budget": 0.3922
+    },
+    {
+      "alpha": 0.86,
+      "P_success": 0.5883,
+      "P_over_days": 0.0267,
+      "P_over_budget": 0.3967
+    },
+    {
+      "alpha": 0.87,
+      "P_success": 0.5853,
+      "P_over_days": 0.0255,
+      "P_over_budget": 0.4005
+    },
+    {
+      "alpha": 0.88,
+      "P_success": 0.5821,
+      "P_over_days": 0.0242,
+      "P_over_budget": 0.4044
+    },
+    {
+      "alpha": 0.89,
+      "P_success": 0.5798,
+      "P_over_days": 0.0226,
+      "P_over_budget": 0.4075
+    },
+    {
+      "alpha": 0.9,
+      "P_success": 0.5771,
+      "P_over_days": 0.0211,
+      "P_over_budget": 0.4111
+    },
+    {
+      "alpha": 0.91,
+      "P_success": 0.573,
+      "P_over_days": 0.0196,
+      "P_over_budget": 0.4158
+    },
+    {
+      "alpha": 0.92,
+      "P_success": 0.5704,
+      "P_over_days": 0.0182,
+      "P_over_budget": 0.4192
+    },
+    {
+      "alpha": 0.93,
+      "P_success": 0.5673,
+      "P_over_days": 0.0176,
+      "P_over_budget": 0.4228
+    },
+    {
+      "alpha": 0.94,
+      "P_success": 0.5638,
+      "P_over_days": 0.0165,
+      "P_over_budget": 0.427
+    },
+    {
+      "alpha": 0.95,
+      "P_success": 0.5604,
+      "P_over_days": 0.0158,
+      "P_over_budget": 0.4308
+    },
+    {
+      "alpha": 0.96,
+      "P_success": 0.5561,
+      "P_over_days": 0.0148,
+      "P_over_budget": 0.4355
+    },
+    {
+      "alpha": 0.97,
+      "P_success": 0.5539,
+      "P_over_days": 0.0138,
+      "P_over_budget": 0.4381
+    },
+    {
+      "alpha": 0.98,
+      "P_success": 0.5498,
+      "P_over_days": 0.0132,
+      "P_over_budget": 0.4427
+    },
+    {
+      "alpha": 0.99,
+      "P_success": 0.5464,
+      "P_over_days": 0.0122,
+      "P_over_budget": 0.4468
+    },
+    {
+      "alpha": 1.0,
+      "P_success": 0.543,
+      "P_over_days": 0.0111,
+      "P_over_budget": 0.451
+    }
+  ]
+}
