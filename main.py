@@ -119,15 +119,8 @@ def run_project() -> None:
             f"ожидалось {PLOT_FILENAMES}"
         )
 
-    # 5.5. Поиск оптимального сценария ускорения (alpha) и доп. графики
-    opt_result = find_optimal_scenario()
-    _save_json(RESULTS_DIR / "optimization.json", opt_result)
-
-    opt_data = run_monte_carlo(
-        build_interpolated_params(opt_result["best"]["alpha"]),
-        n_sim=N_SIM,
-        seed=SEED,
-    )
+    # 5.5. Моделирование оптимального сценария (alpha*) и доп. графики
+    opt_data = run_monte_carlo(opt_params, n_sim=N_SIM, seed=SEED)
 
     build_optimization_plots(
         base_data,
@@ -153,6 +146,7 @@ def run_project() -> None:
     comparison_3["opt_vs_base_pct"] = (
         comparison_3["opt_vs_base_abs"] / comparison_3["BASE"] * 100.0
     )
+    comparison_3.to_csv(RESULTS_DIR / "comparison_3.csv", index=False, encoding="utf-8", float_format="%.10f")
 
     # 6. Краткий итог в консоли.
     print("\n=== BASE: теоретические характеристики ===")
